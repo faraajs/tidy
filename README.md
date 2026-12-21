@@ -7,6 +7,16 @@ Automatic screenshot and photo conversion to AVIF or WebP on Android.
 ![Android 11+](https://img.shields.io/badge/Android-11%2B-green)
 ![64-bit ABIs](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20x86__64-blue)
 
+<p align="center">
+  <a href="https://github.com/faraajs/tidy/releases/download/v2.3.1/tidy-demo-1080p30.mp4">
+    <img src="docs/demo-preview.webp" alt="Tidy product demo — automatic local image compression on Android" width="760" />
+  </a>
+  <br />
+  <sub>
+    <a href="https://github.com/faraajs/tidy/releases/download/v2.3.1/tidy-demo-1080p30.mp4">Watch full 1080p demo with sound (MP4, 5.0 MB)</a>
+  </sub>
+</p>
+
 ## Download Tidy 2.3.1
 
 **[Download APK 2.3.1 — Android installer (9.4 MB)](https://github.com/faraajs/tidy/releases/download/v2.3.1/tidy-v2.3.1-arm64-x86_64.apk)**
