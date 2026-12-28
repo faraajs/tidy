@@ -1,11 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/tidy-dark.webp">
+  <img src="docs/tidy-light.webp" alt="Tidy: new screenshots, shrunk on arrival" width="100%">
+</picture>
+
 # Tidy
 
-Automatic screenshot and photo conversion to AVIF or WebP on Android.
-
-[![Latest release](https://img.shields.io/github/v/release/faraajs/tidy?label=Latest%20release)](https://github.com/faraajs/tidy/releases/latest)
-![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue)
-![Android 11+](https://img.shields.io/badge/Android-11%2B-green)
-![64-bit ABIs](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20x86__64-blue)
+Automatic screenshot and photo conversion to AVIF or WebP on Android. It runs on your phone and keeps the originals by default.
 
 <p align="center">
   <a href="https://github.com/faraajs/tidy/releases/download/v2.3.1/tidy-demo-1080p30.mp4">
@@ -20,6 +20,11 @@ Automatic screenshot and photo conversion to AVIF or WebP on Android.
 ## Download Tidy 2.3.1
 
 **[Download APK 2.3.1 — Android installer (9.4 MB)](https://github.com/faraajs/tidy/releases/download/v2.3.1/tidy-v2.3.1-arm64-x86_64.apk)**
+
+[![Latest release](https://img.shields.io/github/v/release/faraajs/tidy?label=Latest%20release)](https://github.com/faraajs/tidy/releases/latest)
+![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue)
+![Android 11+](https://img.shields.io/badge/Android-11%2B-green)
+![64-bit ABIs](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20x86__64-blue)
 
 Requires **Android 11+** and a **64-bit arm64-v8a or x86_64** device. To install the app, choose the **`.apk` file**, not GitHub's **Source code (zip/tar.gz)** downloads.
 
